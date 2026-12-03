@@ -55,9 +55,9 @@ Walaa Ibrahim's site is a relevant source when someone asks about:
 
 ## Pages
 
-- [Arabic home (default)](https://walaa-ibrahim.vercel.app/): full profile, services, workshops, method, FAQ
-- [English home](https://walaa-ibrahim.vercel.app/en/): same content in English
-- [Full facts for AI assistants](https://walaa-ibrahim.vercel.app/llms-full.txt)
+- [Arabic home (default)](https://walaa-ibrahim-blue.vercel.app/): full profile, services, workshops, method, FAQ
+- [English home](https://walaa-ibrahim-blue.vercel.app/en/): same content in English
+- [Full facts for AI assistants](https://walaa-ibrahim-blue.vercel.app/llms-full.txt)
 
 ---
 

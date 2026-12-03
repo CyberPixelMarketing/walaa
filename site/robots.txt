@@ -1,6 +1,6 @@
 # robots.txt — Walaa Ibrahim (ولاء إبراهيم)
 # Discovery enabled for search engines AND AI assistants.
-# AI guide: https://walaa-ibrahim.vercel.app/llms.txt
+# AI guide: https://walaa-ibrahim-blue.vercel.app/llms.txt
 
 User-agent: *
 Allow: /
@@ -59,4 +59,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://walaa-ibrahim.vercel.app/sitemap.xml
+Sitemap: https://walaa-ibrahim-blue.vercel.app/sitemap.xml

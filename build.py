@@ -2,7 +2,7 @@
 """Builds the Walaa Ibrahim one-page site in Arabic (/) and English (/en/)."""
 import json, os, shutil, html, sys
 
-BASE = os.environ.get('BASE', 'https://walaa-ibrahim.vercel.app').rstrip('/')
+BASE = os.environ.get('BASE', 'https://walaa-ibrahim-blue.vercel.app').rstrip('/')
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'site')
 WA = '971504077885'
